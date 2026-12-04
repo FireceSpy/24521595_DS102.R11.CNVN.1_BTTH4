@@ -1,0 +1,21 @@
+{
+    "assignment": 3,
+    "model": {
+        "method": "Soft-margin SVM, primal objective, SGD (NumPy)",
+        "C": 1.0,
+        "learning_rate": 0.001,
+        "epochs": 55
+    },
+    "validation": {
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1": 0.9565217391304348,
+        "accuracy": 0.9523809523809523
+    },
+    "test": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526316,
+        "accuracy": 0.9523809523809523
+    }
+}
